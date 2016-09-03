@@ -1,1 +1,4 @@
 # First part: MatLab / Simulink
+
+# Overview
+The purpose of Simulink project is to prepare input data for Arduino part. The audio signal is splitted by frequencies to six channels, decimated to proper sample rate and sent via serial port to Arduino device.
