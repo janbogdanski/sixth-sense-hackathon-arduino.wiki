@@ -10,7 +10,7 @@ The purpose of Simulink project is to prepare input data for Arduino part. The a
 Audio file with 44100 samples per second (mp3, wma, wav)
 
 ## Filters
-6 bandpass filters used to split input signal to six main frequencties, to cover 200Hz - 3kHz range. The widest human ear can recognize frequencies 10Hz - 20kHz, during conversation are used 100Hz - 10kHz. To simulate this we used set of frequencies:
+6 bandpass filters from FDATool library (Digital Filter Analysis) used to split input signal to six main frequencties, to cover 200Hz - 3kHz range. The widest human ear can recognize frequencies 10Hz - 20kHz, during conversation are used 100Hz - 10kHz. To simulate this the most common set of frequencies was used:
 * 500Hz
 * 800Hz
 * 1kHz
@@ -19,5 +19,8 @@ Audio file with 44100 samples per second (mp3, wma, wav)
 * 2.5kHz
 
 ![simulink frequencies](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-frequencies.png)
+
+Each filter is a bandpass filter
+![simulink filter](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-filter.png)
 
 ## Output
