@@ -25,6 +25,7 @@ Each filter is a bandpass filter
 ![simulink filter](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-filter.png)
 
 Example characteristic:
+
 ![simulink filter response](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-filter-response.png)
 
 ## Resample
