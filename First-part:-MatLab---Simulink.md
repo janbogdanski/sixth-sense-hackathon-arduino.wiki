@@ -21,6 +21,7 @@ Audio file with 44100 samples per second (mp3, wma, wav)
 ![simulink frequencies](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-frequencies.png)
 
 Each filter is a bandpass filter
+
 ![simulink filter](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-filter.png)
 
 ## Output
