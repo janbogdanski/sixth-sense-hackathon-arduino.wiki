@@ -32,5 +32,7 @@ Writes values to pins by analogWrite function.
 
 ###void serialEvent() 
 Waits for data and reads it from COM port. Using functions to calculate output values from incoming data.
+
 Gets input byte and calculates value to be sent on output.
+
 Gets input byte and calculates pin number that output data will be sent to.
