@@ -23,10 +23,12 @@ Audio file with 44100 samples per second (mp3, wma, wav)
 Each filter is a bandpass filter
 
 ![simulink filter](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-filter.png)
+
 Example characteristic:
 
 ## Resample
 Output signal should be sampled in 100Hz frequency, so input (44100Hz) have to be downsampled by 441 value
+
 ![simulink resample](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-resample.png)
 
 ## Output
