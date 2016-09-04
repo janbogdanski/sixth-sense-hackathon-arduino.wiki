@@ -30,3 +30,4 @@ Output signal should be sampled in 100Hz frequency, so input (44100Hz) have to b
 ![simulink resample](https://github.com/janbogdanski/sixth-sense-hackathon-arduino/blob/master/img/simulink-resample.png)
 
 ## Output
+Channels are muxed to vector, which is sent via serial port (COM) to Arduino device
